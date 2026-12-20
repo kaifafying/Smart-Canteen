@@ -1,0 +1,53 @@
+nescafe / Ginger Tea: no unique usable image found
+nescafe / Cheese Sandwich: no unique usable image found
+nescafe / Paneer Sandwich: no unique usable image found
+nescafe / Veg Grilled Sandwich: no unique usable image found
+nescafe / Garlic Bread: no unique usable image found
+nescafe / Chocolate Muffin: no unique usable image found
+rajwadi / North Indian Thali: no unique usable image found
+rajwadi / Paneer Thali: no unique usable image found
+rajwadi / Dal Rice: no unique usable image found
+rajwadi / Roti Sabzi: no unique usable image found
+rajwadi / Chole Bhature: no unique usable image found
+rajwadi / Rajma Chawal: no unique usable image found
+rajwadi / Kadhi Chawal: no unique usable image found
+rajwadi / Jeera Rice: no unique usable image found
+rajwadi / Veg Pulao: no unique usable image found
+rajwadi / Paneer Butter Masala: no unique usable image found
+rajwadi / Shahi Paneer: no unique usable image found
+rajwadi / Dal Tadka: no unique usable image found
+rajwadi / Mix Veg: no unique usable image found
+rajwadi / Aloo Paratha: no unique usable image found
+rajwadi / Paneer Paratha: no unique usable image found
+rajwadi / Plain Roti: no unique usable image found
+rajwadi / Butter Roti: no unique usable image found
+rajwadi / Butter Naan: no unique usable image found
+happiness / French Fries: no unique usable image found
+happiness / Veg Wrap: no unique usable image found
+happiness / Paneer Wrap: no unique usable image found
+happiness / Aloo Tikki Burger: no unique usable image found
+happiness / Double Patty Burger: no unique usable image found
+happiness / Margherita Pizza: no unique usable image found
+happiness / Farmhouse Pizza: no unique usable image found
+happiness / Corn Cheese Pizza: no unique usable image found
+happiness / Garlic Bread: no unique usable image found
+happiness / Cheese Garlic Bread: no unique usable image found
+happiness / Veg Grilled Sandwich: no unique usable image found
+happiness / Cheese Sandwich: no unique usable image found
+happiness / Masala Maggi: no unique usable image found
+happiness / Cheese Maggi: no unique usable image found
+happiness / Veg Nuggets: no unique usable image found
+beverage / Mango Shake: no unique usable image found
+beverage / Chocolate Shake: no unique usable image found
+beverage / Fresh Lime Juice: no unique usable image found
+beverage / Cold Drinks: no unique usable image found
+beverage / Strawberry Shake: no unique usable image found
+beverage / Oreo Shake: no unique usable image found
+beverage / Banana Shake: no unique usable image found
+beverage / Butterscotch Shake: no unique usable image found
+beverage / Mango Lassi: no unique usable image found
+beverage / Sweet Lassi: no unique usable image found
+beverage / Salted Lassi: no unique usable image found
+beverage / Mint Mojito: no unique usable image found
+beverage / Iced Tea: no unique usable image found
+beverage / Mineral Water: no unique usable image found

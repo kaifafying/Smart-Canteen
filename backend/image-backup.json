@@ -1,0 +1,602 @@
+[
+  {
+    "id": "6b268342e686e3278e337a11",
+    "shop": "Nescafe",
+    "name": "Cappuccino",
+    "image": "/images/nescafe-cappuccino.jpg"
+  },
+  {
+    "id": "6b268342e686e3278e337a12",
+    "shop": "Nescafe",
+    "name": "Cold Coffee",
+    "image": "/images/nescafe-cold-coffee.jpg"
+  },
+  {
+    "id": "6b268342e686e3278e337a13",
+    "shop": "Nescafe",
+    "name": "Masala Tea",
+    "image": "/images/nescafe-masala-tea.jpg"
+  },
+  {
+    "id": "6b268342e686e3278e337a14",
+    "shop": "Nescafe",
+    "name": "Veg Sandwich",
+    "image": "/images/nescafe-veg-sandwich.jpg"
+  },
+  {
+    "id": "6b268e890382656b3fb8b6e7",
+    "shop": "Nescafe",
+    "name": "Americano",
+    "image": "/images/nescafe-americano.jpg"
+  },
+  {
+    "id": "6b268e890382656b3fb8b6ea",
+    "shop": "Nescafe",
+    "name": "Cafe Latte",
+    "image": "/images/nescafe-cafe-latte.jpg"
+  },
+  {
+    "id": "6b268e890382656b3fb8b6ed",
+    "shop": "Nescafe",
+    "name": "Mocha",
+    "image": "/images/nescafe-mocha.jpg"
+  },
+  {
+    "id": "6b268e890382656b3fb8b6f0",
+    "shop": "Nescafe",
+    "name": "Espresso",
+    "image": "/images/nescafe-espresso.jpg"
+  },
+  {
+    "id": "6b268e890382656b3fb8b6f3",
+    "shop": "Nescafe",
+    "name": "Iced Americano",
+    "image": "/images/nescafe-iced-americano.jpg"
+  },
+  {
+    "id": "6b268e890382656b3fb8b6f6",
+    "shop": "Nescafe",
+    "name": "Vanilla Cold Coffee",
+    "image": "/images/nescafe-vanilla-cold-coffee.jpg"
+  },
+  {
+    "id": "6b268e890382656b3fb8b6f9",
+    "shop": "Nescafe",
+    "name": "Chocolate Cold Coffee",
+    "image": "/images/nescafe-chocolate-cold-coffee.jpg"
+  },
+  {
+    "id": "6b268e8a0382656b3fb8b6fc",
+    "shop": "Nescafe",
+    "name": "Hot Chocolate",
+    "image": "/images/nescafe-hot-chocolate.jpg"
+  },
+  {
+    "id": "6b268e8a0382656b3fb8b6ff",
+    "shop": "Nescafe",
+    "name": "Green Tea",
+    "image": "/images/nescafe-green-tea.jpg"
+  },
+  {
+    "id": "6b268e8a0382656b3fb8b702",
+    "shop": "Nescafe",
+    "name": "Ginger Tea",
+    "image": "https://images.unsplash.com/photo-1571934811356-5cc061b6821f?auto=format&fit=crop&w=700&q=85"
+  },
+  {
+    "id": "6b268e8a0382656b3fb8b705",
+    "shop": "Nescafe",
+    "name": "Lemon Tea",
+    "image": "/images/nescafe-lemon-tea.jpg"
+  },
+  {
+    "id": "6b268e8a0382656b3fb8b708",
+    "shop": "Nescafe",
+    "name": "Cheese Sandwich",
+    "image": "https://images.unsplash.com/photo-1528735602780-2552fd46c7af?auto=format&fit=crop&w=700&q=85"
+  },
+  {
+    "id": "6b268e8a0382656b3fb8b70b",
+    "shop": "Nescafe",
+    "name": "Paneer Sandwich",
+    "image": "https://images.unsplash.com/photo-1528735602780-2552fd46c7af?auto=format&fit=crop&w=700&q=85"
+  },
+  {
+    "id": "6b268e8a0382656b3fb8b70e",
+    "shop": "Nescafe",
+    "name": "Veg Grilled Sandwich",
+    "image": "https://images.unsplash.com/photo-1528735602780-2552fd46c7af?auto=format&fit=crop&w=700&q=85"
+  },
+  {
+    "id": "6b268e8a0382656b3fb8b711",
+    "shop": "Nescafe",
+    "name": "Garlic Bread",
+    "image": "https://images.unsplash.com/photo-1528735602780-2552fd46c7af?auto=format&fit=crop&w=700&q=85"
+  },
+  {
+    "id": "6b268e8a0382656b3fb8b714",
+    "shop": "Nescafe",
+    "name": "Chocolate Muffin",
+    "image": "https://images.unsplash.com/photo-1572490122747-3968b75cc699?auto=format&fit=crop&w=700&q=85"
+  },
+  {
+    "id": "6b268342e686e3278e337a19",
+    "shop": "Rajwadi",
+    "name": "North Indian Thali",
+    "image": "https://b.zmtcdn.com/data/pictures/chains/6/22049776/1752599959a4f4e702-2025-4d3b-a31c-83270b794aca.jpeg?crop=750%3A500%3B%2A%2C%2A&fit=around%7C750%3A500"
+  },
+  {
+    "id": "6b268342e686e3278e337a1a",
+    "shop": "Rajwadi",
+    "name": "Paneer Thali",
+    "image": "https://images.unsplash.com/photo-1567188040759-fb8a883dc6d8?auto=format&fit=crop&w=700&q=85"
+  },
+  {
+    "id": "6b268342e686e3278e337a1b",
+    "shop": "Rajwadi",
+    "name": "Dal Rice",
+    "image": "https://images.unsplash.com/photo-1512058564366-18510be2db19?auto=format&fit=crop&w=700&q=85"
+  },
+  {
+    "id": "6b268342e686e3278e337a1c",
+    "shop": "Rajwadi",
+    "name": "Roti Sabzi",
+    "image": "https://images.unsplash.com/photo-1546833999-b9f581a1996d?auto=format&fit=crop&w=700&q=85"
+  },
+  {
+    "id": "6b268e8a0382656b3fb8b71e",
+    "shop": "Rajwadi",
+    "name": "Chole Bhature",
+    "image": "https://images.unsplash.com/photo-1546833999-b9f581a1996d?auto=format&fit=crop&w=700&q=85"
+  },
+  {
+    "id": "6b268e8a0382656b3fb8b721",
+    "shop": "Rajwadi",
+    "name": "Rajma Chawal",
+    "image": "https://images.unsplash.com/photo-1512058564366-18510be2db19?auto=format&fit=crop&w=700&q=85"
+  },
+  {
+    "id": "6b268e8a0382656b3fb8b724",
+    "shop": "Rajwadi",
+    "name": "Kadhi Chawal",
+    "image": "https://images.unsplash.com/photo-1512058564366-18510be2db19?auto=format&fit=crop&w=700&q=85"
+  },
+  {
+    "id": "6b268e8b0382656b3fb8b727",
+    "shop": "Rajwadi",
+    "name": "Jeera Rice",
+    "image": "https://images.unsplash.com/photo-1512058564366-18510be2db19?auto=format&fit=crop&w=700&q=85"
+  },
+  {
+    "id": "6b268e8b0382656b3fb8b72a",
+    "shop": "Rajwadi",
+    "name": "Veg Pulao",
+    "image": "https://images.unsplash.com/photo-1512058564366-18510be2db19?auto=format&fit=crop&w=700&q=85"
+  },
+  {
+    "id": "6b268e8b0382656b3fb8b72d",
+    "shop": "Rajwadi",
+    "name": "Paneer Butter Masala",
+    "image": "https://images.unsplash.com/photo-1567188040759-fb8a883dc6d8?auto=format&fit=crop&w=700&q=85"
+  },
+  {
+    "id": "6b268e8b0382656b3fb8b730",
+    "shop": "Rajwadi",
+    "name": "Shahi Paneer",
+    "image": "https://images.unsplash.com/photo-1567188040759-fb8a883dc6d8?auto=format&fit=crop&w=700&q=85"
+  },
+  {
+    "id": "6b268e8b0382656b3fb8b733",
+    "shop": "Rajwadi",
+    "name": "Dal Tadka",
+    "image": "https://images.unsplash.com/photo-1546833999-b9f581a1996d?auto=format&fit=crop&w=700&q=85"
+  },
+  {
+    "id": "6b268e8b0382656b3fb8b736",
+    "shop": "Rajwadi",
+    "name": "Mix Veg",
+    "image": "https://images.unsplash.com/photo-1546833999-b9f581a1996d?auto=format&fit=crop&w=700&q=85"
+  },
+  {
+    "id": "6b268e8b0382656b3fb8b739",
+    "shop": "Rajwadi",
+    "name": "Aloo Paratha",
+    "image": "https://images.unsplash.com/photo-1546833999-b9f581a1996d?auto=format&fit=crop&w=700&q=85"
+  },
+  {
+    "id": "6b268e8b0382656b3fb8b73c",
+    "shop": "Rajwadi",
+    "name": "Paneer Paratha",
+    "image": "https://images.unsplash.com/photo-1567188040759-fb8a883dc6d8?auto=format&fit=crop&w=700&q=85"
+  },
+  {
+    "id": "6b268e8b0382656b3fb8b73f",
+    "shop": "Rajwadi",
+    "name": "Plain Roti",
+    "image": "https://images.unsplash.com/photo-1546833999-b9f581a1996d?auto=format&fit=crop&w=700&q=85"
+  },
+  {
+    "id": "6b268e8b0382656b3fb8b742",
+    "shop": "Rajwadi",
+    "name": "Butter Roti",
+    "image": "https://images.unsplash.com/photo-1546833999-b9f581a1996d?auto=format&fit=crop&w=700&q=85"
+  },
+  {
+    "id": "6b268e8c0382656b3fb8b745",
+    "shop": "Rajwadi",
+    "name": "Butter Naan",
+    "image": "https://images.unsplash.com/photo-1546833999-b9f581a1996d?auto=format&fit=crop&w=700&q=85"
+  },
+  {
+    "id": "6b268e8c0382656b3fb8b748",
+    "shop": "Rajwadi",
+    "name": "Veg Raita",
+    "image": "/images/rajwadi-veg-raita.jpg"
+  },
+  {
+    "id": "6b268e8d0382656b3fb8b74b",
+    "shop": "Rajwadi",
+    "name": "Gulab Jamun",
+    "image": "/images/rajwadi-gulab-jamun.jpg"
+  },
+  {
+    "id": "6b268342e686e3278e337a2a",
+    "shop": "Beverage",
+    "name": "Mango Shake",
+    "image": "https://images.unsplash.com/photo-1572490122747-3968b75cc699?auto=format&fit=crop&w=700&q=85"
+  },
+  {
+    "id": "6b268342e686e3278e337a2b",
+    "shop": "Beverage",
+    "name": "Chocolate Shake",
+    "image": "https://images.unsplash.com/photo-1624781748172-7151704a42b5?fm=jpg&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTJ8fG1pbGtzaGFrZXxlbnwwfHwwfHx8MA%3D%3D&ixlib=rb-4.0.3&q=60&w=3000"
+  },
+  {
+    "id": "6b268342e686e3278e337a2c",
+    "shop": "Beverage",
+    "name": "Fresh Lime Juice",
+    "image": "https://images.unsplash.com/photo-1513558161293-cdad765edc91?auto=format&fit=crop&w=700&q=85"
+  },
+  {
+    "id": "6b268342e686e3278e337a2d",
+    "shop": "Beverage",
+    "name": "Cold Drinks",
+    "image": "https://images.unsplash.com/photo-1513558161293-cdad765edc91?auto=format&fit=crop&w=700&q=85"
+  },
+  {
+    "id": "6b268e910382656b3fb8b7d7",
+    "shop": "Beverage",
+    "name": "Strawberry Shake",
+    "image": "https://assets.nextorder.co/menu-items/ls7Uju4VmXLUcbSwYYyE/generated_1781482052358.png"
+  },
+  {
+    "id": "6b268e910382656b3fb8b7da",
+    "shop": "Beverage",
+    "name": "Oreo Shake",
+    "image": "https://assets.softup.io/grc/public/categories/dfffdfae-62e1-45df-b3cd-aff8d2785c38.jpg"
+  },
+  {
+    "id": "6b268e910382656b3fb8b7dd",
+    "shop": "Beverage",
+    "name": "Banana Shake",
+    "image": "https://sebplatform.api.groupe-seb.com/statics/8e49fede-9713-49d2-bf64-49363db676b2.jpg?fit=scale&w=1920"
+  },
+  {
+    "id": "6b268e910382656b3fb8b7e0",
+    "shop": "Beverage",
+    "name": "Butterscotch Shake",
+    "image": "https://dms.mydukaan.io/original/jpeg/media/aa39dfc4-f883-46e6-8805-eff5ac3df051.png"
+  },
+  {
+    "id": "6b268e910382656b3fb8b7e3",
+    "shop": "Beverage",
+    "name": "Mango Lassi",
+    "image": "https://images.unsplash.com/photo-1513558161293-cdad765edc91?auto=format&fit=crop&w=700&q=85"
+  },
+  {
+    "id": "6b268e910382656b3fb8b7e6",
+    "shop": "Beverage",
+    "name": "Sweet Lassi",
+    "image": "https://www.sharmispassions.com/wp-content/uploads/2023/08/sweet-lassi3.jpg"
+  },
+  {
+    "id": "6b268e910382656b3fb8b7e9",
+    "shop": "Beverage",
+    "name": "Salted Lassi",
+    "image": "https://images.unsplash.com/photo-1513558161293-cdad765edc91?auto=format&fit=crop&w=700&q=85"
+  },
+  {
+    "id": "6b268e910382656b3fb8b7ec",
+    "shop": "Beverage",
+    "name": "Watermelon Juice",
+    "image": "/images/beverage-watermelon-juice.jpg"
+  },
+  {
+    "id": "6b268e910382656b3fb8b7ef",
+    "shop": "Beverage",
+    "name": "Orange Juice",
+    "image": "/images/beverage-orange-juice.png"
+  },
+  {
+    "id": "6b268e910382656b3fb8b7f2",
+    "shop": "Beverage",
+    "name": "Pineapple Juice",
+    "image": "/images/beverage-pineapple-juice.jpg"
+  },
+  {
+    "id": "6b268e910382656b3fb8b7f5",
+    "shop": "Beverage",
+    "name": "Mosambi Juice",
+    "image": "/images/beverage-mosambi-juice.jpg"
+  },
+  {
+    "id": "6b268e910382656b3fb8b7f8",
+    "shop": "Beverage",
+    "name": "Lemon Soda",
+    "image": "/images/beverage-lemon-soda.jpg"
+  },
+  {
+    "id": "6b268e920382656b3fb8b7fb",
+    "shop": "Beverage",
+    "name": "Mint Mojito",
+    "image": "https://images.unsplash.com/photo-1513558161293-cdad765edc91?auto=format&fit=crop&w=700&q=85"
+  },
+  {
+    "id": "6b268e920382656b3fb8b7fe",
+    "shop": "Beverage",
+    "name": "Cold Coffee",
+    "image": "/images/beverage-cold-coffee.jpg"
+  },
+  {
+    "id": "6b268e920382656b3fb8b801",
+    "shop": "Beverage",
+    "name": "Iced Tea",
+    "image": "https://images.unsplash.com/photo-1571934811356-5cc061b6821f?auto=format&fit=crop&w=700&q=85"
+  },
+  {
+    "id": "6b268e920382656b3fb8b804",
+    "shop": "Beverage",
+    "name": "Mineral Water",
+    "image": "https://images.unsplash.com/photo-1513558161293-cdad765edc91?auto=format&fit=crop&w=700&q=85"
+  },
+  {
+    "id": "6b268e8e0382656b3fb8b753",
+    "shop": "Happiness",
+    "name": "Classic Veg Burger",
+    "image": "/images/happiness-classic-veg-burger.jpg"
+  },
+  {
+    "id": "6b268e8e0382656b3fb8b756",
+    "shop": "Happiness",
+    "name": "Cheese Burger",
+    "image": "/images/happiness-cheese-burger.jpg"
+  },
+  {
+    "id": "6b268e8e0382656b3fb8b759",
+    "shop": "Happiness",
+    "name": "Paneer Burger",
+    "image": "/images/happiness-paneer-burger.jpg"
+  },
+  {
+    "id": "6b268e8e0382656b3fb8b75c",
+    "shop": "Happiness",
+    "name": "French Fries",
+    "image": "https://images.unsplash.com/photo-1573080496219-bb080dd4f877?auto=format&fit=crop&w=700&q=85"
+  },
+  {
+    "id": "6b268e8e0382656b3fb8b75f",
+    "shop": "Happiness",
+    "name": "Peri Peri Fries",
+    "image": "/images/happiness-peri-peri-fries.jpg"
+  },
+  {
+    "id": "6b268e8e0382656b3fb8b762",
+    "shop": "Happiness",
+    "name": "Cheese Fries",
+    "image": "/images/happiness-cheese-fries.jpg"
+  },
+  {
+    "id": "6b268e8e0382656b3fb8b765",
+    "shop": "Happiness",
+    "name": "Veg Wrap",
+    "image": "https://images.unsplash.com/photo-1626700051175-6818013e1d4f?auto=format&fit=crop&w=700&q=85"
+  },
+  {
+    "id": "6b268e8e0382656b3fb8b768",
+    "shop": "Happiness",
+    "name": "Paneer Wrap",
+    "image": "https://images.unsplash.com/photo-1626700051175-6818013e1d4f?auto=format&fit=crop&w=700&q=85"
+  },
+  {
+    "id": "6b268e8e0382656b3fb8b76b",
+    "shop": "Happiness",
+    "name": "Aloo Tikki Burger",
+    "image": "https://b.zmtcdn.com/data/pictures/chains/2/21086512/618d8a014cda1a7c4fb1c14e2b2e3b59.jpeg"
+  },
+  {
+    "id": "6b268e8e0382656b3fb8b76e",
+    "shop": "Happiness",
+    "name": "Double Patty Burger",
+    "image": "https://snapcalorie-webflow-website.s3.us-east-2.amazonaws.com/media/food_pics_v2/medium/duplo_cheeseburguer.jpg"
+  },
+  {
+    "id": "6b268e8e0382656b3fb8b771",
+    "shop": "Happiness",
+    "name": "Margherita Pizza",
+    "image": "https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=700&q=85"
+  },
+  {
+    "id": "6b268e8f0382656b3fb8b774",
+    "shop": "Happiness",
+    "name": "Farmhouse Pizza",
+    "image": "https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=700&q=85"
+  },
+  {
+    "id": "6b268e8f0382656b3fb8b777",
+    "shop": "Happiness",
+    "name": "Corn Cheese Pizza",
+    "image": "https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=700&q=85"
+  },
+  {
+    "id": "6b268e8f0382656b3fb8b77a",
+    "shop": "Happiness",
+    "name": "Garlic Bread",
+    "image": "https://images.unsplash.com/photo-1528735602780-2552fd46c7af?auto=format&fit=crop&w=700&q=85"
+  },
+  {
+    "id": "6b268e8f0382656b3fb8b77d",
+    "shop": "Happiness",
+    "name": "Cheese Garlic Bread",
+    "image": "https://images.unsplash.com/photo-1528735602780-2552fd46c7af?auto=format&fit=crop&w=700&q=85"
+  },
+  {
+    "id": "6b268e8f0382656b3fb8b780",
+    "shop": "Happiness",
+    "name": "Veg Grilled Sandwich",
+    "image": "https://images.unsplash.com/photo-1528735602780-2552fd46c7af?auto=format&fit=crop&w=700&q=85"
+  },
+  {
+    "id": "6b268e8f0382656b3fb8b783",
+    "shop": "Happiness",
+    "name": "Cheese Sandwich",
+    "image": "https://images.unsplash.com/photo-1528735602780-2552fd46c7af?auto=format&fit=crop&w=700&q=85"
+  },
+  {
+    "id": "6b268e8f0382656b3fb8b786",
+    "shop": "Happiness",
+    "name": "Masala Maggi",
+    "image": "https://images.unsplash.com/photo-1626700051175-6818013e1d4f?auto=format&fit=crop&w=700&q=85"
+  },
+  {
+    "id": "6b268e8f0382656b3fb8b789",
+    "shop": "Happiness",
+    "name": "Cheese Maggi",
+    "image": "https://images.unsplash.com/photo-1626700051175-6818013e1d4f?auto=format&fit=crop&w=700&q=85"
+  },
+  {
+    "id": "6b268e8f0382656b3fb8b78c",
+    "shop": "Happiness",
+    "name": "Veg Nuggets",
+    "image": "https://images.unsplash.com/photo-1573080496219-bb080dd4f877?auto=format&fit=crop&w=700&q=85"
+  },
+  {
+    "id": "6b268e8f0382656b3fb8b794",
+    "shop": "Momos Adda",
+    "name": "Veg Steamed Momos",
+    "image": "https://images.unsplash.com/photo-1563245372-f21724e3856d?auto=format&fit=crop&w=700&q=85"
+  },
+  {
+    "id": "6b268e8f0382656b3fb8b797",
+    "shop": "Momos Adda",
+    "name": "Paneer Steamed Momos",
+    "image": "https://images.unsplash.com/photo-1563245372-f21724e3856d?auto=format&fit=crop&w=700&q=85"
+  },
+  {
+    "id": "6b268e8f0382656b3fb8b79a",
+    "shop": "Momos Adda",
+    "name": "Corn Cheese Momos",
+    "image": "https://images.unsplash.com/photo-1563245372-f21724e3856d?auto=format&fit=crop&w=700&q=85"
+  },
+  {
+    "id": "6b268e8f0382656b3fb8b79d",
+    "shop": "Momos Adda",
+    "name": "Veg Fried Momos",
+    "image": "https://media-assets.swiggy.com/swiggy/image/upload/fl_lossy%2Cf_auto%2Cq_auto/FOOD_CATALOG/IMAGES/CMS/2024/9/4/5bfe9407-6955-4166-adad-ce8d1cdd98dd_582328aa-171b-4f49-8793-0b4226f8f9f1.jpg"
+  },
+  {
+    "id": "6b268e8f0382656b3fb8b7a0",
+    "shop": "Momos Adda",
+    "name": "Paneer Fried Momos",
+    "image": "https://images.unsplash.com/photo-1563245372-f21724e3856d?auto=format&fit=crop&w=700&q=85"
+  },
+  {
+    "id": "6b268e900382656b3fb8b7a3",
+    "shop": "Momos Adda",
+    "name": "Kurkure Momos",
+    "image": "https://images.unsplash.com/photo-1563245372-f21724e3856d?auto=format&fit=crop&w=700&q=85"
+  },
+  {
+    "id": "6b268e900382656b3fb8b7a6",
+    "shop": "Momos Adda",
+    "name": "Peri Peri Momos",
+    "image": "https://images.unsplash.com/photo-1563245372-f21724e3856d?auto=format&fit=crop&w=700&q=85"
+  },
+  {
+    "id": "6b268e900382656b3fb8b7a9",
+    "shop": "Momos Adda",
+    "name": "Tandoori Veg Momos",
+    "image": "https://media-assets.swiggy.com/swiggy/image/upload/fl_lossy%2Cf_auto%2Cq_auto%2Cw_300%2Ch_300%2Ce_grayscale%2Cc_fit/FOOD_CATALOG/IMAGES/CMS/2025/9/28/b4e18ea8-bfed-42ce-bb37-ab6b4a182180_8423e412-d774-4986-bd96-5f9377282093.jpg"
+  },
+  {
+    "id": "6b268e900382656b3fb8b7ac",
+    "shop": "Momos Adda",
+    "name": "Tandoori Paneer Momos",
+    "image": "https://images.unsplash.com/photo-1563245372-f21724e3856d?auto=format&fit=crop&w=700&q=85"
+  },
+  {
+    "id": "6b268e900382656b3fb8b7af",
+    "shop": "Momos Adda",
+    "name": "Afghani Momos",
+    "image": "https://images.unsplash.com/photo-1563245372-f21724e3856d?auto=format&fit=crop&w=700&q=85"
+  },
+  {
+    "id": "6b268e900382656b3fb8b7b2",
+    "shop": "Momos Adda",
+    "name": "Chilli Momos",
+    "image": "https://cdn01.s4shops.com/skytabweb/uploads/9a522583-8aae-f011-8e61-6045bd84c55e/07ac147f-8dae-f011-8e61-6045bd84c55e.jpg"
+  },
+  {
+    "id": "6b268e900382656b3fb8b7b5",
+    "shop": "Momos Adda",
+    "name": "Schezwan Momos",
+    "image": "https://images.unsplash.com/photo-1563245372-f21724e3856d?auto=format&fit=crop&w=700&q=85"
+  },
+  {
+    "id": "6b268e900382656b3fb8b7b8",
+    "shop": "Momos Adda",
+    "name": "Gravy Momos",
+    "image": "https://images.unsplash.com/photo-1563245372-f21724e3856d?auto=format&fit=crop&w=700&q=85"
+  },
+  {
+    "id": "6b268e900382656b3fb8b7bb",
+    "shop": "Momos Adda",
+    "name": "Momos Platter",
+    "image": "https://images.unsplash.com/photo-1563245372-f21724e3856d?auto=format&fit=crop&w=700&q=85"
+  },
+  {
+    "id": "6b268e900382656b3fb8b7be",
+    "shop": "Momos Adda",
+    "name": "Mini Momos",
+    "image": "https://images.unsplash.com/photo-1563245372-f21724e3856d?auto=format&fit=crop&w=700&q=85"
+  },
+  {
+    "id": "6b268e900382656b3fb8b7c1",
+    "shop": "Momos Adda",
+    "name": "Veg Spring Roll",
+    "image": "https://images.unsplash.com/photo-1626700051175-6818013e1d4f?auto=format&fit=crop&w=700&q=85"
+  },
+  {
+    "id": "6b268e900382656b3fb8b7c4",
+    "shop": "Momos Adda",
+    "name": "Chilli Potato",
+    "image": "https://images.unsplash.com/photo-1573080496219-bb080dd4f877?auto=format&fit=crop&w=700&q=85"
+  },
+  {
+    "id": "6b268e900382656b3fb8b7c7",
+    "shop": "Momos Adda",
+    "name": "Honey Chilli Potato",
+    "image": "https://images.unsplash.com/photo-1573080496219-bb080dd4f877?auto=format&fit=crop&w=700&q=85"
+  },
+  {
+    "id": "6b268e900382656b3fb8b7ca",
+    "shop": "Momos Adda",
+    "name": "Masala Noodles",
+    "image": "https://images.unsplash.com/photo-1626700051175-6818013e1d4f?auto=format&fit=crop&w=700&q=85"
+  },
+  {
+    "id": "6b268e900382656b3fb8b7cd",
+    "shop": "Momos Adda",
+    "name": "Cold Drink",
+    "image": "https://images.unsplash.com/photo-1513558161293-cdad765edc91?auto=format&fit=crop&w=700&q=85"
+  }
+]
